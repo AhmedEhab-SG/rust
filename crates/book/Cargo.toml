@@ -1,9 +1,25 @@
 [package]
 name = "book"
-version = "0.1.0"
-edition = "2024"
+
+version = { workspace = true }
+edition = { workspace = true }
+authors = { workspace = true }
+license = { workspace = true }
+repository = { workspace = true }
+readme = { workspace = true }
 
 [dependencies]
-utils = { path = "../utils" }
 colored = "3.0.0"
 rand = "0.9.2"
+
+[[example]]
+name = "ch01"
+path = "./chapters/_01_getting_started.rs"
+
+[[example]]
+name = "ch02"
+path = "./chapters/_02_guessing_game.rs"
+
+[[example]]
+name = "ch03"
+path = "./chapters/_03_common_concepts.rs"

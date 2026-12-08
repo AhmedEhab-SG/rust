@@ -1,9 +1,11 @@
 [workspace]
-resolver = "2"
-members = [
-  "crates/experiments",
-  "crates/problems",
-  "crates/stds",
-  "crates/book",
-  "crates/utils",
-]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+edition = "2024"
+version = "0.1.0"
+readme = "./README.md"
+authors = ["Ahmed Ehab <ahmed@ahmedehab-sg.com>"]
+repository = "https://github.com/AhmedEhab-SG/rust"
+license = "MIT"

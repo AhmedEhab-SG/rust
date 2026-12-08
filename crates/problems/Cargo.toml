@@ -1,7 +1,61 @@
 [package]
 name = "problems"
-version = "0.1.0"
-edition = "2024"
 
-[dependencies]
-utils = { path = "../utils" }
+version = { workspace = true }
+edition = { workspace = true }
+authors = { workspace = true }
+license = { workspace = true }
+repository = { workspace = true }
+readme = { workspace = true }
+
+[[example]]
+name = "lc0001"
+path = "./leet_code/arrays_and_hashing/_0001_two_sum.rs"
+
+[[example]]
+name = "lc0002"
+path = "./leet_code/_0002_add_two_numbers.rs"
+
+[[example]]
+name = "lc0003"
+path = "./leet_code/_0003_longest_substing_without_repeating_characters.rs"
+
+[[example]]
+name = "lc0004"
+path = "./leet_code/_0004_madien_of_two_sorted_arrays.rs"
+
+[[example]]
+name = "lc0005"
+path = "./leet_code/_0005_longest_palindromic_substring.rs"
+
+[[example]]
+name = "lc0036"
+path = "./leet_code/arrays_and_hashing/_0036_valid_sudoku.rs"
+
+[[example]]
+name = "lc0049"
+path = "./leet_code/arrays_and_hashing/_0049_group_anagrams.rs"
+
+[[example]]
+name = "lc0128"
+path = "./leet_code/arrays_and_hashing/_0128_longest_consecutive_sequence.rs"
+
+[[example]]
+name = "lc0217"
+path = "./leet_code/arrays_and_hashing/_0217_contains_duplicate.rs"
+
+[[example]]
+name = "lc0238"
+path = "./leet_code/arrays_and_hashing/_0238_product_of_array_except_self.rs"
+
+[[example]]
+name = "lc0242"
+path = "./leet_code/arrays_and_hashing/_0242_vaild_anagram.rs"
+
+[[example]]
+name = "lc0271"
+path = "./leet_code/arrays_and_hashing/_0271_encode_and_decode_strings.rs"
+
+[[example]]
+name = "lc0347"
+path = "./leet_code/arrays_and_hashing/_0347_top_k_frequent_elements.rs"

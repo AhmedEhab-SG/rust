@@ -1,0 +1,5 @@
+[alias]
+chapter = "run -p book --example"
+problem = "run -p problems --example"
+experiment = "run -p experiments --example"
+std = "run -p stds --example"

@@ -1,7 +1,17 @@
 [package]
 name = "experiments"
-version = "0.1.0"
-edition = "2024"
 
-[dependencies]
-utils = { path = "../utils" }
+version = { workspace = true }
+edition = { workspace = true }
+authors = { workspace = true }
+license = { workspace = true }
+repository = { workspace = true }
+readme = { workspace = true }
+
+[[example]]
+name = "moving_closure"
+path = "./cases/moving_closure.rs"
+
+[[example]]
+name = "no_inheritance"
+path = "./cases/no_inheritance.rs"
