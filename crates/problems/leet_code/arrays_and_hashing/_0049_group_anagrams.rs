@@ -10,6 +10,12 @@ impl Solution {
         for s in strs {
             let mut key = [0u8; 26];
 
+            // For "eat":
+            // 'e' → 101 - 97 = 4  → key[4]  += 1
+            // 'a' →  97 - 97 = 0  → key[0]  += 1
+            // 't' → 116 - 97 = 19 → key[19] += 1
+            //
+            // key = [1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0]
             for b in s.bytes() {
                 key[(b - b'a') as usize] += 1;
             }

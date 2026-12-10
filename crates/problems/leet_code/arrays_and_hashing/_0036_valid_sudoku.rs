@@ -5,45 +5,25 @@ struct Solution;
 // problem: https://leetcode.com/problems/valid-sudoku/
 impl Solution {
     pub fn is_valid_sudoku(board: Vec<Vec<char>>) -> bool {
-        // validate row
-        for (row_i, row) in board.iter().enumerate() {
-            let mut set: HashSet<char> = HashSet::with_capacity(row.len());
+        let mut rows: Vec<HashSet<char>> = vec![HashSet::new(); 9];
+        let mut cols: Vec<HashSet<char>> = vec![HashSet::new(); 9];
+        let mut squares: Vec<HashSet<char>> = vec![HashSet::new(); 9];
 
-            for (col_i, _) in row.iter().enumerate() {
-                let item = board[row_i][col_i];
-
-                if item != '.' && !set.insert(item) {
-                    return false;
+        for row in 0..9 {
+            for col in 0..9 {
+                if board[row][col] == '.' {
+                    continue;
                 }
-            }
-        }
 
-        // validate col
-        for (row_i, row) in board.iter().enumerate() {
-            let mut set: HashSet<char> = HashSet::with_capacity(row.len());
+                let char = board[row][col];
 
-            for (col_i, _) in row.iter().enumerate() {
-                let item = board[col_i][row_i];
+                let square_i = (row / 3) * 3 + (col / 3);
 
-                if item != '.' && !set.insert(item) {
+                if !rows[row].insert(char)
+                    || !cols[col].insert(char)
+                    || !squares[square_i].insert(char)
+                {
                     return false;
-                }
-            }
-        }
-
-        // valiate boxs since its 9x9
-        for box_row in (0..9).step_by(3) {
-            for box_col in (0..9).step_by(3) {
-                let mut set = HashSet::new();
-
-                for row in box_row..(box_row + 3) {
-                    for col in box_col..(box_col + 3) {
-                        let item = board[row][col];
-
-                        if item != '.' && !set.insert(item) {
-                            return false;
-                        }
-                    }
                 }
             }
         }
